@@ -1,0 +1,36 @@
+{
+  "compilerOptions": {
+    // Compile sang ES2022 (JavaScript hiện đại, hỗ trợ async/await, optional chaining, etc.)
+    "target": "es2022",
+    
+    // Dùng ES modules (import/export) thay vì CommonJS
+    "module": "es2022",
+    
+    // Cách TypeScript resolve imports (bundler = tương thích với Vite, Webpack, esbuild)
+    "moduleResolution": "bundler",
+    
+    // Bắt buộc type annotation, không cho implicit any, check cực kỳ nghiêm ngặt
+    "strict": true,
+    
+    // Khi access array/object qua index, bắt buộc check boundary (tránh undefined)
+    "noUncheckedIndexedAccess": true,
+    
+    // Optional property phải khai báo rõ (không cho undefined im lặng)
+    "exactOptionalPropertyTypes": true,
+    
+    // Catch error phải explicit type (không cho any), buộc type-safe error handling
+    "useUnknownInCatchVariables": true,
+    
+    // Bỏ qua check type trong .d.ts của node_modules (tốc độ compile nhanh hơn)
+    "skipLibCheck": true,
+    
+    // Folder source code (input)
+    "rootDir": "src",
+    
+    // Folder output JavaScript được compile
+    "outDir": "dist"
+  },
+  
+  // Chỉ compile những file trong folder src
+  "include": ["src"]
+}
